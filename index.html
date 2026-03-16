@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="E/DevStudio: desarrollo web profesional a medida. Sitios ultrarrápidos, seguros y optimizados para SEO. Solicita asesoría gratuita.">
+<meta http-equiv="content-language" content="es">
+<link rel="canonical" href="https://tusitio.com">
+<link rel="alternate" hreflang="es" href="https://tusitio.com">
+<meta property="og:title" content="E/DevStudio — Desarrollo Web Profesional">
+<meta property="og:description" content="Creamos sitios web ultrarrápidos, seguros y optimizados para SEO.">
+<meta property="og:image" content="https://tusitio.com/imagen-compartida.jpg">
+<meta property="og:url" content="https://tusitio.com">
+<meta name="twitter:card" content="summary_large_image">
+<title>E/DevStudio — Desarrollo Web Profesional</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"E/DevStudio","description":"Desarrollo web profesional a medida.","url":"https://tusitio.com","logo":"https://tusitio.com/logo.png","sameAs":["https://twitter.com/tucuenta","https://linkedin.com/company/tucuenta"],"address":{"@type":"PostalAddress","addressLocality":"Tu Ciudad","addressCountry":"VE"}}
+</script>
+</head>
+<body>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<canvas id="bg-canvas"></canvas>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#servicios" onclick="closeMobile()">Servicios</a>
+  <a href="#tecnologias" onclick="closeMobile()">Tecnologías</a>
+  <a href="#planes" onclick="closeMobile()">Planes</a>
+  <a href="#por-que" onclick="closeMobile()">Por qué nosotros</a>
+  <a href="#contacto" onclick="closeMobile()">Contacto</a>
+</div>
+
+<nav>
+  <a href="#hero" class="logo"><span class="lc">&lt;E/</span><span class="lw">DevStudio</span><span class="lc">&gt;</span></a>
+  <ul class="nav-links">
+    <li><a href="#servicios" title="Ver nuestros servicios de desarrollo web">Servicios</a></li>
+    <li><a href="#tecnologias" title="Tecnologías que utilizamos">Tecnologías</a></li>
+    <li><a href="#planes" title="Planes de soporte y mantenimiento">Planes</a></li>
+    <li><a href="#por-que" title="Ventajas del desarrollo a medida">Por qué nosotros</a></li>
+    <li><a href="#contacto" title="Formulario de contacto y asesoría">Contacto</a></li>
+  </ul>
+  <div class="nav-btns">
+    <a href="#contacto" class="btn-primary" title="Formulario de contacto y asesoría">Asesoría gratuita</a>
+    <button class="hamburger" onclick="toggleMobile()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="tag">Desarrollo Web Profesional</div>
+    <h1 class="hero-title">Desarrollo Web<br><em>Profesional</em><br>a la Medida</h1>
+    <p class="hero-sub">Creamos sitios web ultrarrápidos, seguros y optimizados para SEO con código puro. Tu negocio merece una presencia digital impecable.</p>
+    <div class="hero-actions">
+      <a href="#contacto" class="btn-cta">Solicita asesoría gratuita</a>
+      <a href="#servicios" class="btn-outline">Ver servicios &#8594;</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">100% Código propio</div>
+      <div class="stat-item">A+ PageSpeed Score</div>
+      <div class="stat-item">24/7 Soporte activo</div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <svg viewBox="0 0 440 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="hg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0057FF" stop-opacity=".18"/><stop offset="100%" stop-color="#0057FF" stop-opacity="0"/></radialGradient>
+        <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <ellipse cx="220" cy="180" rx="200" ry="160" fill="url(#hg)"/>
+      <rect x="60" y="50" width="320" height="210" rx="8" fill="#0d1117" stroke="#1f2937" stroke-width="1.5"/>
+      <rect x="60" y="50" width="320" height="32" rx="8" fill="#111827"/>
+      <rect x="60" y="66" width="320" height="16" fill="#111827"/>
+      <circle cx="80" cy="66" r="5" fill="#FF5F56"/><circle cx="96" cy="66" r="5" fill="#FFBD2E"/><circle cx="112" cy="66" r="5" fill="#27C93F"/>
+      <rect x="130" y="58" width="180" height="16" rx="3" fill="#0d1117" stroke="#1f2937" stroke-width="1"/>
+      <text x="140" y="70" font-family="monospace" font-size="8" fill="#374151">edevstudio.com</text>
+      <circle cx="300" cy="66" r="4" fill="none" stroke="#39FF14" stroke-width="1.5"/><line x1="303" y1="69" x2="306" y2="72" stroke="#39FF14" stroke-width="1.5"/>
+      <rect x="60" y="82" width="320" height="178" fill="#060810"/>
+      <rect x="60" y="82" width="72" height="178" fill="#0a0f1a"/>
+      <rect x="72" y="98" width="48" height="6" rx="3" fill="#1f2937"/>
+      <rect x="72" y="112" width="36" height="5" rx="2.5" fill="#0057FF" opacity=".6"/>
+      <rect x="72" y="124" width="42" height="5" rx="2.5" fill="#1f2937"/><rect x="72" y="136" width="38" height="5" rx="2.5" fill="#1f2937"/>
+      <rect x="72" y="148" width="44" height="5" rx="2.5" fill="#1f2937"/><rect x="72" y="162" width="30" height="5" rx="2.5" fill="#1f2937"/>
+      <rect x="144" y="92" width="224" height="52" rx="4" fill="#111827"/>
+      <rect x="156" y="104" width="100" height="8" rx="4" fill="#1f2937"/>
+      <rect x="156" y="118" width="70" height="6" rx="3" fill="#0057FF" opacity=".5"/>
+      <rect x="156" y="130" width="52" height="10" rx="2" fill="#0057FF"/><rect x="214" y="130" width="44" height="10" rx="2" fill="#1f2937"/>
+      <rect x="144" y="152" width="68" height="44" rx="3" fill="#111827"/>
+      <rect x="220" y="152" width="68" height="44" rx="3" fill="#111827"/>
+      <rect x="296" y="152" width="72" height="44" rx="3" fill="#111827"/>
+      <text x="155" y="172" font-family="monospace" font-size="11" fill="#0057FF">&#9889;</text>
+      <text x="231" y="172" font-family="monospace" font-size="11" fill="#39FF14">&#128737;</text>
+      <text x="307" y="172" font-family="monospace" font-size="11" fill="#0057FF">&#128200;</text>
+      <rect x="144" y="204" width="160" height="5" rx="2.5" fill="#1f2937" opacity=".5"/>
+      <rect x="144" y="214" width="120" height="5" rx="2.5" fill="#1f2937" opacity=".35"/>
+      <rect x="144" y="224" width="140" height="5" rx="2.5" fill="#1f2937" opacity=".25"/>
+      <g filter="url(#glow)">
+        <rect x="10" y="30" width="110" height="60" rx="6" fill="#0d1117" stroke="#0057FF" stroke-width="1"/>
+        <text x="22" y="52" font-family="monospace" font-size="8" fill="rgba(255,255,255,.4)">PAGESPEED</text>
+        <text x="22" y="75" font-family="Syne,sans-serif" font-size="22" font-weight="800" fill="#39FF14">A+</text>
+        <text x="56" y="75" font-family="monospace" font-size="11" fill="rgba(255,255,255,.5)">100</text>
+        <circle cx="104" cy="40" r="4" fill="#39FF14"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+      </g>
+      <rect x="320" y="18" width="108" height="60" rx="6" fill="#0d1117" stroke="#1f2937" stroke-width="1"/>
+      <text x="332" y="40" font-family="monospace" font-size="8" fill="rgba(255,255,255,.4)">LOAD TIME</text>
+      <text x="332" y="65" font-family="Syne,sans-serif" font-size="20" font-weight="800" fill="#0057FF">&lt;0.8s</text>
+      <rect x="330" y="242" width="100" height="68" rx="6" fill="#0d1117" stroke="#1f2937" stroke-width="1"/>
+      <text x="342" y="264" font-family="monospace" font-size="8" fill="rgba(255,255,255,.4)">SEO SCORE</text>
+      <text x="342" y="295" font-family="Syne,sans-serif" font-size="24" font-weight="800" fill="#0057FF">98%</text>
+      <rect x="2" y="200" width="100" height="52" rx="6" fill="#0d1117" stroke="#1f2937" stroke-width="1"/>
+      <text x="14" y="222" font-family="monospace" font-size="8" fill="rgba(255,255,255,.4)">SEGURIDAD</text>
+      <text x="14" y="243" font-family="Syne,sans-serif" font-size="17" font-weight="800" fill="#0057FF">SSL A+</text>
+    </svg>
+  </div>
+</section>
+
+<!-- QUE HACEMOS -->
+<section id="que-hacemos">
+  <div class="wwd-grid">
+    <div class="reveal">
+      <div class="tag">¿Qué hacemos?</div>
+      <h2 class="section-title">Soluciones digitales diseñadas para crecer</h2>
+      <p class="section-text">En E/DevStudio desarrollamos soluciones digitales a medida. Nos especializamos en código puro, garantizando sitios más rápidos, seguros y con mejor posicionamiento.</p>
+    </div>
+    <div class="feature-cards reveal" style="transition-delay:.2s">
+      <div class="feature-card"><div class="feature-card-icon">&#9889;</div><div class="feature-card-title">Velocidad extrema</div><div class="feature-card-text">Solo el código justo para cargar en milisegundos, sin plugins ni plantillas.</div></div>
+      <div class="feature-card"><div class="feature-card-icon">&#128737;</div><div class="feature-card-title">Seguridad robusta</div><div class="feature-card-text">Sin CMS vulnerables. Superficie de ataque mínima para proteger tu negocio.</div></div>
+      <div class="feature-card"><div class="feature-card-icon">&#128200;</div><div class="feature-card-title">SEO de calidad</div><div class="feature-card-text">Código semántico y limpio que los motores de búsqueda premian.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios">
+  <div class="servicios-header reveal">
+    <div>
+      <div class="tag">Servicios</div>
+      <h2 class="section-title">Nuestros servicios de<br>desarrollo web</h2>
+    </div>
+    <a href="#contacto" class="btn-link">Solicitar asesoría &#8594;</a>
+  </div>
+  <div class="services-grid reveal" style="transition-delay:.15s">
+    <div class="service-card">
+      <div class="service-icon">&#127919;</div>
+      <h3 class="service-name">Landing Page</h3>
+      <div class="service-desc">Una sola página diseñada para convertir visitantes en clientes. Carga ultrarrápida y enfoque total en la conversión.</div>
+      <div class="service-price">$300 <span>USD</span></div>
+    </div>
+    <div class="service-card popular">
+      <div class="popular-badge">&#11088; Popular</div>
+      <div class="service-icon">&#127970;</div>
+      <h3 class="service-name">Sitio Corporativo</h3>
+      <div class="service-desc">Hasta 5 secciones clave. Perfecto para profesionales y marcas que quieren mostrar su identidad con diseño limpio.</div>
+      <div class="service-price">$500 <span>USD</span></div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">&#127981;</div>
+      <h3 class="service-name">Sitio Empresarial</h3>
+      <div class="service-desc">Más de 5 páginas, estructuras complejas y funcionalidades avanzadas. Ideal para catálogos o integraciones externas.</div>
+      <div class="service-price">$1,000 <span>USD</span></div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">&#9881;</div>
+      <h3 class="service-name">Apps Web a Medida</h3>
+      <div class="service-desc">SPA, PWA, paneles de administración, APIs y automatizaciones con JavaScript moderno.</div>
+      <div class="service-price consult" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Consultar precio &#8594;</div>
+    </div>
+  </div>
+</section>
+
+<!-- TECNOLOGIAS -->
+<section id="tecnologias">
+  <div class="tech-grid">
+    <div class="reveal">
+      <div class="tag">Stack tecnológico</div>
+      <h2 class="section-title">Las mejores tecnologías para el mejor rendimiento</h2>
+      <p class="section-text">Herramientas modernas para garantizar rendimiento, escalabilidad y mantenibilidad a largo plazo.</p>
+      <p class="section-text" style="margin-top:1.5rem">El código semántico de HTML5, combinado con CSS Grid y Flexbox, permite crear diseños totalmente personalizados y ligeros. Esto se traduce en tiempos de carga mínimos y una experiencia de usuario superior, factores clave para el posicionamiento orgánico.</p>
+      <div class="pills-wrap">
+        <div class="pill">HTML Semántico</div><div class="pill">CSS Moderno</div><div class="pill">Flexbox &amp; Grid</div>
+        <div class="pill">JavaScript</div><div class="pill">Animaciones CSS</div><div class="pill">Frameworks Ligeros</div>
+      </div>
+    </div>
+    <div class="reveal" style="transition-delay:.2s">
+      <div class="line-divider"></div>
+      <p style="font-family:var(--mono);font-size:.62rem;text-transform:uppercase;letter-spacing:.12em;color:rgba(255,255,255,.3);margin-bottom:.5rem">Hospedaje recomendado</p>
+      <div class="hosting-cards">
+        <div class="hosting-card"><div class="hosting-icon">&#9650;</div><div><div class="hosting-name">Vercel</div><div class="hosting-desc">CDN global, despliegue continuo, ideal para estáticos y apps.</div></div><div class="hosting-badge rec">Recomendado</div></div>
+        <div class="hosting-card"><div class="hosting-icon">&#9889;</div><div><div class="hosting-name">Hostinger</div><div class="hosting-desc">Económico y confiable. Soporte 24/7 y alto rendimiento.</div></div><div class="hosting-badge eco">Económico</div></div>
+        <div class="hosting-card"><div class="hosting-icon">&#127760;</div><div><div class="hosting-name">Tu proveedor</div><div class="hosting-desc">También trabajamos con el proveedor que prefieras.</div></div><div class="hosting-badge flex">Flexible</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANES -->
+<section id="planes">
+  <div class="reveal">
+    <div class="tag">Soporte &amp; Mantenimiento</div>
+    <h2 class="section-title">Planes de cuidado continuo</h2>
+    <p class="planes-sub">Opcionales. Al ser código propio, el mantenimiento se enfoca en la evolución real de tu negocio.</p>
+  </div>
+  <div class="planes-grid reveal" style="transition-delay:.2s">
+    <div class="plan-card">
+      <h3 class="plan-name">Básico</h3>
+      <div style="font-size:.8rem;color:rgba(255,255,255,.38);font-weight:300">Para empezar con lo esencial</div>
+      <div class="plan-price">$50 <small>/mes</small></div>
+      <ul class="plan-features">
+        <li class="yes">Monitoreo disponibilidad 24/7</li><li class="yes">Gestión hosting y dominio</li><li class="yes">Copias de seguridad del código</li>
+        <li>Actualización de contenido</li><li>Ajustes de diseño y nuevas secciones</li><li>Optimización mensual de rendimiento</li>
+        <li>Estrategia SEO avanzada</li><li>Análisis de métricas y comportamiento</li><li>Soporte técnico prioritario</li>
+      </ul>
+    </div>
+    <div class="plan-card featured">
+      <div class="plan-badge">&#11088; Más popular</div>
+      <h3 class="plan-name">Profesional</h3>
+      <div style="font-size:.8rem;color:rgba(255,255,255,.38);font-weight:300">El equilibrio perfecto</div>
+      <div class="plan-price">$100 <small>/mes</small></div>
+      <ul class="plan-features">
+        <li class="yes">Monitoreo disponibilidad 24/7</li><li class="yes">Gestión hosting y dominio</li><li class="yes">Copias de seguridad del código</li>
+        <li class="yes">Actualización de contenido</li><li class="yes">Ajustes de diseño y nuevas secciones</li><li class="yes">Optimización mensual de rendimiento</li>
+        <li>Estrategia SEO avanzada</li><li>Análisis de métricas y comportamiento</li><li>Soporte técnico prioritario</li>
+      </ul>
+    </div>
+    <div class="plan-card">
+      <h3 class="plan-name">Full</h3>
+      <div style="font-size:.8rem;color:rgba(255,255,255,.38);font-weight:300">Máxima potencia y control</div>
+      <div class="plan-price">$300 <small>/mes</small></div>
+      <ul class="plan-features">
+        <li class="yes">Monitoreo disponibilidad 24/7</li><li class="yes">Gestión hosting y dominio</li><li class="yes">Copias de seguridad del código</li>
+        <li class="yes">Actualización de contenido</li><li class="yes">Ajustes de diseño y nuevas secciones</li><li class="yes">Optimización mensual de rendimiento</li>
+        <li class="yes">Estrategia SEO avanzada</li><li class="yes">Análisis de métricas y comportamiento</li><li class="yes">Soporte técnico prioritario</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- POR QUE -->
+<section id="por-que" style="padding-bottom:0">
+  <div class="pq-top reveal">
+    <div>
+      <div class="tag">¿Por qué elegirnos?</div>
+      <h2 class="section-title">Código puro vs.<br>constructores visuales</h2>
+      <div class="quote-block">
+        <p>"A diferencia de los constructores visuales, un sitio hecho a medida es como un traje de sastre: más rápido, más seguro y totalmente escalable."</p>
+        <p style="font-size:.95rem;color:rgba(255,255,255,.6);margin-top:1rem;font-style:normal;font-family:var(--body);font-weight:300">Además, al no depender de plugins ni actualizaciones forzadas, tu sitio mantiene un rendimiento constante y una seguridad sólida a lo largo del tiempo.</p>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:.75rem;justify-content:center">
+      <div style="font-family:var(--mono);font-size:.62rem;text-transform:uppercase;letter-spacing:.15em;color:rgba(255,255,255,.25)">Ventajas clave</div>
+      <div style="font-family:var(--display);font-size:5rem;font-weight:800;color:var(--blue);line-height:1">4</div>
+      <div style="font-size:.9rem;color:rgba(255,255,255,.4);font-weight:300">razones para elegir<br>desarrollo a medida</div>
+    </div>
+  </div>
+  <div class="seo-banner reveal" style="transition-delay:.15s">
+    <div class="seo-banner-inner">
+      <div class="seo-advantages">
+        <div class="seo-adv-grid">
+          <div class="seo-adv-item"><div class="seo-adv-icon">&#9889;</div><div class="seo-adv-title">Velocidad superior</div><div class="seo-adv-text">Sin código innecesario. A+ en Google PageSpeed, factor clave para el SEO y la conversión.</div></div>
+          <div class="seo-adv-item"><div class="seo-adv-icon">&#128737;</div><div class="seo-adv-title">Seguridad robusta</div><div class="seo-adv-text">Sin CMS vulnerables. Superficie de ataque mínima para proteger tu negocio y tus clientes.</div></div>
+          <div class="seo-adv-item"><div class="seo-adv-icon">&#128269;</div><div class="seo-adv-title">SEO de calidad</div><div class="seo-adv-text">Código semántico y limpio que los motores de búsqueda premian con mejor posicionamiento.</div></div>
+          <div class="seo-adv-item"><div class="seo-adv-icon">&#128640;</div><div class="seo-adv-title">Escalabilidad total</div><div class="seo-adv-text">Código fuente completo. Cualquier evolución o integración se realiza limpia y eficientemente.</div></div>
+        </div>
+      </div>
+      <div class="seo-visual">
+        <svg viewBox="0 0 600 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs><radialGradient id="gs" cx="42%" cy="48%" r="45%"><stop offset="0%" stop-color="#0057FF" stop-opacity=".18"/><stop offset="100%" stop-color="#0057FF" stop-opacity="0"/></radialGradient></defs>
+          <rect width="600" height="340" fill="url(#gs)"/>
+          <circle cx="240" cy="160" r="124" fill="rgba(0,87,255,.07)" stroke="#0057FF" stroke-width="3"/>
+          <circle cx="240" cy="160" r="116" fill="rgba(6,8,16,.9)"/>
+          <line x1="336" y1="258" x2="416" y2="318" stroke="#0057FF" stroke-width="11" stroke-linecap="round"/>
+          <text x="162" y="178" font-family="Syne,Arial,sans-serif" font-size="72" font-weight="800" fill="#0057FF" letter-spacing="-3">SEO</text>
+          <rect x="162" y="186" width="160" height="5" rx="2.5" fill="#0057FF" opacity=".55"/>
+          <rect x="162" y="204" width="148" height="7" rx="3.5" fill="rgba(0,87,255,.4)"/>
+          <rect x="162" y="218" width="112" height="7" rx="3.5" fill="rgba(0,87,255,.25)"/>
+          <circle r="6" fill="#39FF14" opacity=".75"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#op"/></animateMotion></circle>
+          <path id="op" d="M240,30 A130,130 0 1,1 239.9,30" fill="none"/>
+          <rect x="440" y="60" width="148" height="62" rx="4" fill="#0d1117" stroke="#1f2937" stroke-width="1"/>
+          <text x="454" y="84" font-family="monospace" font-size="10" fill="rgba(255,255,255,.35)">PAGESPEED</text>
+          <text x="454" y="110" font-family="Syne,Arial,sans-serif" font-size="22" font-weight="800" fill="#39FF14">A+ 100</text>
+          <rect x="450" y="146" width="148" height="62" rx="4" fill="#0d1117" stroke="rgba(0,87,255,.3)" stroke-width="1"/>
+          <text x="464" y="170" font-family="monospace" font-size="10" fill="rgba(255,255,255,.35)">LOAD TIME</text>
+          <text x="464" y="196" font-family="Syne,Arial,sans-serif" font-size="22" font-weight="800" fill="#0057FF">&lt;0.8s</text>
+          <rect x="436" y="232" width="148" height="62" rx="4" fill="#0d1117" stroke="#1f2937" stroke-width="1"/>
+          <text x="450" y="256" font-family="monospace" font-size="10" fill="rgba(255,255,255,.35)">SEO SCORE</text>
+          <text x="450" y="282" font-family="Syne,Arial,sans-serif" font-size="22" font-weight="800" fill="#39FF14">98%</text>
+        </svg>
+      </div>
+    </div>
+    <div class="seo-strip">
+      <span>Posicionamiento orgánico</span><span class="seo-strip-dot">·</span>
+      <span>Rendimiento superior</span><span class="seo-strip-dot">·</span>
+      <span>Código puro</span><span class="seo-strip-dot">·</span>
+      <span>Seguridad robusta</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="reveal">
+    <div class="tag">Contacto</div>
+    <h2 class="section-title">¿Listo para llevar tu presencia<br>digital al siguiente nivel?</h2>
+    <p class="section-text">Cuéntanos tu idea y te asesoraremos sin compromiso. Respondemos en menos de 24 horas.</p>
+  </div>
+  <div class="contact-grid" style="margin-top:3.5rem">
+    <div class="contact-info reveal">
+      <div class="contact-item"><span>&#128231;</span><span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="f9b3968a81808c94988bb99e94989095d79a9694">[email&#160;protected]</a></span></div>
+      <div class="contact-item"><span>&#128222;</span><span>+58 412-512-8284</span></div>
+      <div class="contact-item"><span>&#9200;</span><span>Menos de 24 horas de respuesta</span></div>
+      <div class="asesoria-box">
+        <div class="asesoria-badge">100% Gratuita · Sin compromiso</div>
+        <div class="asesoria-title">Asesoría inicial</div>
+        <div class="asesoria-text">Analizamos tu proyecto y te presentamos la mejor solución para tu negocio, sin coste y sin ningún tipo de compromiso.</div>
+      </div>
+    </div>
+    <div class="contact-form reveal" style="transition-delay:.2s">
+      <form id="contactForm" novalidate>
+        <input type="hidden" name="access_key" value="9ce72fed-063a-4fa2-ba69-3a367c9d1972">
+        <input type="hidden" name="subject" value="Nuevo mensaje desde E/DevStudio">
+        <input type="hidden" name="replyto" value="Josxyumar@gmail.com">
+        <input type="hidden" name="from_name" value="E/DevStudio Web">
+        <input type="checkbox" name="botcheck" style="display:none">
+        <div class="form-group">
+          <label class="form-label" for="fname">Nombre completo</label>
+          <input id="fname" type="text" name="name" class="form-input" placeholder="Tu nombre..." required>
+          <span class="form-error" id="err-name">Por favor escribe tu nombre</span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="femail">Correo electrónico</label>
+          <input id="femail" type="email" name="email" class="form-input" placeholder="tu@correo.com" required>
+          <span class="form-error" id="err-email">Por favor escribe un correo válido</span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="fmsg">Cuéntanos sobre tu proyecto</label>
+          <textarea id="fmsg" name="message" class="form-textarea" placeholder="Describe tu idea, negocio o proyecto..." required></textarea>
+          <span class="form-error" id="err-msg">Por favor describe tu proyecto</span>
+        </div>
+        <button type="submit" class="form-submit" id="submitBtn">
+          <span id="btnText">Enviar mensaje &#8594;</span>
+          <span id="btnSpinner" style="display:none">Enviando...</span>
+        </button>
+      </form>
+      <div id="formSuccess" style="display:none;padding:2rem;background:rgba(57,255,20,.08);border:1px solid rgba(57,255,20,.3);border-radius:4px;text-align:center">
+        <div style="font-size:2rem;margin-bottom:.75rem">&#10003;</div>
+        <div style="font-family:var(--display);font-size:1.1rem;font-weight:700;margin-bottom:.5rem;color:#39FF14">¡Mensaje enviado!</div>
+        <div style="font-size:.88rem;color:rgba(255,255,255,.5)">Te responderemos en menos de 24 horas.</div>
+      </div>
+      <div id="formError" style="display:none;padding:1.25rem;background:rgba(255,60,60,.08);border:1px solid rgba(255,60,60,.3);border-radius:4px;text-align:center;font-size:.85rem;color:rgba(255,120,120,.8)">
+        Hubo un error al enviar. Escríbenos directamente a <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="7b31140803020e161a093b1c161a121755181416">[email&#160;protected]</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <a href="#hero" class="logo"><span class="lc">&lt;E/</span><span class="lw">DevStudio</span><span class="lc">&gt;</span></a>
+      <p class="footer-tagline">Desarrollo web profesional a la medida. Código puro, resultados reales.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="#servicios">Servicios</a>
+      <a href="#tecnologias">Tecnologías</a>
+      <a href="#planes">Planes</a>
+      <a href="#que-hacemos">¿Qué hacemos?</a>
+      <a href="#por-que">Por qué nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+        <div class="footer-contact-col">
+      <span>&#128231; <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="470d28343f3e322a263507202a262e2b6924282a">[email&#160;protected]</a></span>
+      <span>&#128222; +58 412-512-82
